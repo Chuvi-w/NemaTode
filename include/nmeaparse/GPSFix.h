@@ -207,9 +207,9 @@ namespace nmea {
 		double longitudeDeviation;			// Standard deviation of longitude error (m)
 		double altitudeDeviation;			// Standard deviation of altitude error (m)
 
-		GPSTimestamp GGA_epoch; //latitude, longitude, altitude, geoid_height, quality->lock, diffAge, diffStation, trackingSatellites
+		GPSTimestamp GGA_epoch; //latitude, longitude, altitude, geoid_separation, quality->lock, diffAge, diffStation, trackingSatellites
 		double altitude;		// meters
-		double geoid_height;    // meters
+		double geoid_separation;// meters
 		double latitude;		// degrees N
 		double longitude;		// degrees E
 

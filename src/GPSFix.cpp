@@ -517,7 +517,7 @@ std::string GPSFix::toString(){
 		<< "   Error(lat,lon,alt): " << latitudeDeviation << " m,  " << longitudeDeviation << " m,  " << altitudeDeviation << " m" << endl
 		<< "   Accuracy(H,V):      " << horizontalAccuracy() << " m,   " << verticalAccuracy() << " m" << endl;
 
-	ss << "   Altitude:           " << altitude << " m, Geoid Height " << geoid_height << " m" << endl
+	ss << "   Altitude:           " << altitude << " m, Geoid Sep. " << geoid_separation << " m" << endl
 		<< "   Speed:              " << speed << " km/h" << endl
 		<< "   Travel Dir:         " << travelAngle << " deg  [" << travelAngleToCompassDirection(travelAngle) << "]" << endl
 		<< "   GSV SNR:             avg: " << gsvAverageSNR() << " dB   [min: " << gsvMinSNR() << " dB,  max:" << gsvMaxSNR() << " dB]" << endl;
