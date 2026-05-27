@@ -164,7 +164,7 @@ All data is checked for consistency. For example, visible satellites can never b
     double 		verticalDilution;	// Vertical is less accurate
 
     double 		altitude;		// meters
-    double 		geoid_height;	// meters
+    double 		geoid_separation;	// meters
     double 		latitude;		// degrees N
     double 		longitude;		// degrees E
     double 		speed;			// km/h

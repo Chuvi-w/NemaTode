@@ -213,7 +213,7 @@ GPSFix::GPSFix() {
 	speed = 0;
 	travelAngle = 0;
 	altitude = 0;
-	geoid_height = 0;
+	geoid_separation = 0;
 
 	trackingSatellites = 0;
 }
