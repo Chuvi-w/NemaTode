@@ -205,6 +205,14 @@ void GPSService::read_GxGGA(const NMEASentence& nmea){
 			// leave old value
 		}
 
+		// Height of Geoid
+		if (!nmea.parameters[10].empty()){
+			this->fix.geoid_height = parseDouble(nmea.parameters[10]);
+		}
+		else {
+			// leave old value
+		}
+
 		this->fix.diffAge = parseDouble(nmea.parameters[12]);
 		this->fix.diffStation = nmea.parameters[13];
 

@@ -213,6 +213,7 @@ GPSFix::GPSFix() {
 	speed = 0;
 	travelAngle = 0;
 	altitude = 0;
+	geoid_height = 0;
 
 	trackingSatellites = 0;
 }
@@ -516,7 +517,7 @@ std::string GPSFix::toString(){
 		<< "   Error(lat,lon,alt): " << latitudeDeviation << " m,  " << longitudeDeviation << " m,  " << altitudeDeviation << " m" << endl
 		<< "   Accuracy(H,V):      " << horizontalAccuracy() << " m,   " << verticalAccuracy() << " m" << endl;
 
-	ss << "   Altitude:           " << altitude << " m" << endl
+	ss << "   Altitude:           " << altitude << " m, Geoid Height " << geoid_height << " m" << endl
 		<< "   Speed:              " << speed << " km/h" << endl
 		<< "   Travel Dir:         " << travelAngle << " deg  [" << travelAngleToCompassDirection(travelAngle) << "]" << endl
 		<< "   GSV SNR:             avg: " << gsvAverageSNR() << " dB   [min: " << gsvMinSNR() << " dB,  max:" << gsvMaxSNR() << " dB]" << endl;
